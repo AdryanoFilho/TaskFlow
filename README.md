@@ -27,6 +27,7 @@ O sistema conta com autenticação de usuários, gerenciamento individual de tar
 - Dashboard com estatísticas
 - Perfil do usuário
 - Interface responsiva
+- Tema claro e escuro
 
 ## Tecnologias Utilizadas
 
